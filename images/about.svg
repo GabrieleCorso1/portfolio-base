@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="600" viewBox="0 0 600 600">
+  <rect width="600" height="600" fill="#EBF3FB"/>
+  <rect x="60" y="300" width="480" height="260" rx="8" fill="#F4F8FD" stroke="#D6E4F0" stroke-width="1.5"/>
+  <rect x="80" y="320" width="200" height="12" rx="4" fill="#2E75B6" opacity="0.4"/>
+  <rect x="80" y="344" width="300" height="10" rx="4" fill="#2E75B6" opacity="0.2"/>
+  <rect x="80" y="364" width="260" height="10" rx="4" fill="#2E75B6" opacity="0.2"/>
+  <rect x="80" y="384" width="280" height="10" rx="4" fill="#2E75B6" opacity="0.2"/>
+  <rect x="60" y="200" width="180" height="180" rx="8" fill="#D6E4F0"/>
+  <rect x="260" y="200" width="280" height="85" rx="8" fill="#1F4E79" opacity="0.08" stroke="#D6E4F0" stroke-width="1"/>
+  <rect x="280" y="218" width="120" height="12" rx="4" fill="#1F4E79" opacity="0.5"/>
+  <rect x="280" y="238" width="200" height="10" rx="4" fill="#1F4E79" opacity="0.2"/>
+  <rect x="280" y="256" width="180" height="10" rx="4" fill="#1F4E79" opacity="0.2"/>
+  <circle cx="150" cy="130" r="70" fill="#F5CBA7"/>
+  <ellipse cx="150" cy="72" rx="74" ry="40" fill="#4A3728"/>
+  <rect x="76" y="72" width="148" height="38" fill="#4A3728"/>
+  <circle cx="127" cy="118" r="8" fill="#4A3728"/>
+  <circle cx="173" cy="118" r="8" fill="#4A3728"/>
+  <path d="M132 152 Q150 168 168 152" stroke="#4A3728" stroke-width="3" fill="none" stroke-linecap="round"/>
+  <rect x="100" y="555" width="400" height="34" rx="6" fill="#1F4E79" opacity="0.8"/>
+  <text x="300" y="578" font-family="Arial,sans-serif" font-size="14" fill="white" text-anchor="middle" font-weight="bold">Mario Rossi — Chi sono</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="800" height="600" fill="#D6E4F0"/>
+  <rect x="0" y="420" width="800" height="180" fill="#2E75B6" opacity="0.3"/>
+  <ellipse cx="400" cy="540" rx="200" ry="110" fill="#2E75B6" opacity="0.6"/>
+  <circle cx="400" cy="240" r="110" fill="#F5CBA7"/>
+  <ellipse cx="400" cy="148" rx="115" ry="60" fill="#4A3728"/>
+  <rect x="285" y="148" width="230" height="55" fill="#4A3728"/>
+  <circle cx="362" cy="228" r="11" fill="#4A3728"/>
+  <circle cx="438" cy="228" r="11" fill="#4A3728"/>
+  <circle cx="365" cy="225" r="4" fill="white"/>
+  <circle cx="441" cy="225" r="4" fill="white"/>
+  <path d="M368 272 Q400 295 432 272" stroke="#4A3728" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+  <path d="M275 395 Q310 360 400 348 Q490 360 525 395 L548 530 L252 530 Z" fill="#1F4E79"/>
+  <path d="M368 348 L400 392 L432 348" fill="white"/>
+  <rect x="200" y="552" width="400" height="36" rx="6" fill="#1F4E79" opacity="0.85"/>
+  <text x="400" y="576" font-family="Arial,sans-serif" font-size="15" fill="white" text-anchor="middle" font-weight="bold">Mario Rossi — Web Developer</text>
+</svg>

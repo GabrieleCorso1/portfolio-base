@@ -1,0 +1,275 @@
+/* ─── RESET E BASE ──────────────────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+  background-color: #ffffff;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: #2e75b6;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* ─── CONTAINER ─────────────────────────────────────────────────────────── */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* ─── HEADER ────────────────────────────────────────────────────────────── */
+.header {
+  background-color: #1f4e79;
+  padding: 16px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.nav {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-link {
+  color: #add8e6;
+  font-size: 0.95rem;
+  transition: color 0.2s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* ─── HERO ──────────────────────────────────────────────────────────────── */
+.hero {
+  padding: 80px 0;
+  background-color: #f4f8fd;
+}
+
+.hero-inner {
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-title {
+  font-size: 2.5rem;
+  color: #1f4e79;
+  margin-bottom: 16px;
+  line-height: 1.2;
+}
+
+.hero-subtitle {
+  font-size: 1.1rem;
+  color: #555555;
+  margin-bottom: 32px;
+  max-width: 480px;
+}
+
+.hero-image {
+  flex: 1;
+  max-width: 400px;
+}
+
+.hero-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* ─── BUTTON ────────────────────────────────────────────────────────────── */
+.btn {
+  display: inline-block;
+  background-color: #2e75b6;
+  color: #ffffff;
+  padding: 12px 28px;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: background-color 0.2s;
+}
+
+.btn:hover {
+  background-color: #1f4e79;
+  text-decoration: none;
+}
+
+/* ─── SEZIONE TITOLO ────────────────────────────────────────────────────── */
+.section-title {
+  font-size: 1.75rem;
+  color: #1f4e79;
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.page-title {
+  font-size: 2rem;
+  color: #1f4e79;
+  margin-bottom: 24px;
+}
+
+/* ─── SKILLS ────────────────────────────────────────────────────────────── */
+.skills {
+  padding: 80px 0;
+  background-color: #ffffff;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.skill-card {
+  background-color: #f4f8fd;
+  border: 1px solid #d6e4f0;
+  border-radius: 8px;
+  padding: 32px 24px;
+  text-align: center;
+  transition: box-shadow 0.2s;
+}
+
+.skill-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+}
+
+.skill-icon {
+  font-size: 2rem;
+  display: block;
+  margin-bottom: 12px;
+}
+
+.skill-card h3 {
+  font-size: 1.1rem;
+  color: #1f4e79;
+  margin-bottom: 8px;
+}
+
+.skill-card p {
+  font-size: 0.9rem;
+  color: #555555;
+}
+
+/* ─── ABOUT PAGE ────────────────────────────────────────────────────────── */
+.main {
+  padding: 60px 0;
+}
+
+.about-hero {
+  margin-bottom: 60px;
+}
+
+.about-hero-inner {
+  display: flex;
+  align-items: flex-start;
+  gap: 48px;
+}
+
+.about-image {
+  flex: 0 0 280px;
+}
+
+.about-img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.about-text {
+  flex: 1;
+}
+
+.about-text p {
+  margin-bottom: 16px;
+  color: #444444;
+  font-size: 1.05rem;
+}
+
+/* ─── TIMELINE ──────────────────────────────────────────────────────────── */
+.timeline {
+  padding-top: 40px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.timeline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.timeline-item {
+  display: flex;
+  gap: 32px;
+  align-items: flex-start;
+}
+
+.timeline-year {
+  background-color: #1f4e79;
+  color: #ffffff;
+  font-size: 0.9rem;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 4px;
+  white-space: nowrap;
+  margin-top: 4px;
+}
+
+.timeline-content h3 {
+  font-size: 1.05rem;
+  color: #1f4e79;
+  margin-bottom: 4px;
+}
+
+.timeline-content p {
+  font-size: 0.95rem;
+  color: #555555;
+}
+
+/* ─── FOOTER ────────────────────────────────────────────────────────────── */
+.footer {
+  background-color: #1f4e79;
+  color: #add8e6;
+  padding: 24px 0;
+  text-align: center;
+  font-size: 0.9rem;
+  margin-top: 80px;
+}
